@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Local Website — 5 Modules</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="topbar">
+    <div class="brand">
+        <div class="logo">LW</div>
+        <div>
+            <div class="title">Local Website</div>
+            <div class="subtitle">5 Functional Modules + Prompt Lab + Help Bot</div>
+        </div>
+    </div>
+
+    <div class="top-actions">
+        <button id="toggleBotBtn" class="btn secondary" type="button" title="Enable/Disable Help Bot">Help Bot</button>
+        <a class="btn primary" href="#/prompt-lab">Prompt Lab</a>
+    </div>
+</header>
+
+<div class="layout">
+    <nav class="sidebar">
+        <a class="navlink" href="#/">Home</a>
+        <a class="navlink" href="#/tasks">1) Task Manager</a>
+        <a class="navlink" href="#/notes">2) Notes</a>
+        <a class="navlink" href="#/expenses">3) Expense Tracker</a>
+        <a class="navlink" href="#/pomodoro">4) Pomodoro Timer</a>
+        <a class="navlink" href="#/prompt-lab">5) Prompt Lab</a>
+
+        <div class="divider"></div>
+
+        <div class="small">
+            <div><b>Storage:</b> Browser LocalStorage</div>
+            <div><b>Status:</b> Works on GitHub Pages</div>
+        </div>
+    </nav>
+
+    <main class="main">
+        <div id="app" class="card"></div>
+    </main>
+</div>
+
+<!-- Help Bot widget -->
+<section id="bot" class="bot hidden" aria-live="polite">
+    <div class="bot-header">
+        <div>
+            <b>Help Bot</b>
+            <div class="small muted">Type “help” to see commands.</div>
+        </div>
+        <button id="closeBotBtn" class="btn ghost" type="button">✕</button>
+    </div>
+
+    <div id="botMessages" class="bot-messages"></div>
+
+    <form id="botForm" class="bot-form">
+        <input id="botInput" class="input" placeholder="Ask something… (e.g., add task, export, prompt tips)" autocomplete="off" />
+        <button class="btn primary" type="submit">Send</button>
+    </form>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
